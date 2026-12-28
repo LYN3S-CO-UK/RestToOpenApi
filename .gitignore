@@ -1,0 +1,23 @@
+# Third-party / proprietary input assemblies and generated results
+SOURCE_MATERIAL/
+output*/
+_undoc-test/
+_backup-before-public-split/
+
+# Private framework plugins (not part of the public release)
+private-plugins/
+
+# Collector output packages
+*.zip
+ForestApiPackage/
+
+# Local NuGet package cache
+nuget-local/
+
+# Build output
+bin/
+obj/
+
+# IDE
+.vs/
+*.user
